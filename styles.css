@@ -1,0 +1,79 @@
+:root {
+  --nav-bg-color: linear-gradient(180deg, #0a3a32 0%, #144c3e 100%);
+  --nav-height: 80px;
+  --nav-text-color: #ffffff;
+  --bs-primary: #5b21b6;
+  --bs-secondary: #64748b;
+  --bs-body-bg: #f8fafc;
+}
+
+body {
+  padding-top: 0;
+  font-family: "Funnel Sans", sans-serif;
+}
+
+.hero {
+  --hero-image: none;
+  position: relative;
+  background-image: var(--hero-image);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  padding-top: var(--nav-height);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.hero .container,
+.hero .row,
+.hero .col-md-6 {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1,
+.hero .lead,
+.hero .btn {
+  color: #ffffff !important;
+}
+
+.container-fluid {
+  color: var(--nav-text-color);
+  background-color: var(--nav-bg-color);
+  font-weight: 400;
+}
+
+.navbar.fixed-top {
+  z-index: 1050;
+  height: var(--nav-height);
+  backdrop-filter: blur(5px);
+}
+
+.navbar.fixed-top:after {
+  border-bottom: 3px solid red;
+}
+
+.btn-green {
+  background-color: #10b981;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-green:hover {
+  background-color: #059669;
+  color: #ffffff;
+}
+
+p {
+  font-weight: 400;
+}
